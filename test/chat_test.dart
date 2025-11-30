@@ -1,7 +1,7 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:noise_chat/config/chat/providers/chat_provider.dart';
-import 'package:noise_chat/config/chat/chat_controller.dart';
+import 'package:noise_chat/config/providers/chat_provider.dart';
+import 'package:noise_chat/config/controllers/chat_controller.dart';
 
 void main() {
   test('MessageController sends message and updates notifier', () async {

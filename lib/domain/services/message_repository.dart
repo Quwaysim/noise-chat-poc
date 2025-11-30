@@ -1,5 +1,7 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import '../models/message.dart';
+import 'package:noise_chat/domain/models/message.dart';
+
+/// Here, we call rust functions and do transformations if needed
 
 abstract class MessageRepository {
   Future<List<Message>> getMessages();

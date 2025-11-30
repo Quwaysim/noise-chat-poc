@@ -1,7 +1,7 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:noise_chat/domain/models/message.dart';
 import 'package:noise_chat/domain/services/message_repository.dart';
-import 'package:noise_chat/config/chat/states/chat_state.dart';
+import 'package:noise_chat/config/states/chat_state.dart';
 
 class ChatNotifier extends Notifier<ChatState> {
   late final MessageRepository _repository;

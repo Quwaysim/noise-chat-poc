@@ -1,5 +1,5 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'providers/chat_provider.dart';
+import '../providers/chat_provider.dart';
 import 'package:noise_chat/domain/services/message_repository.dart';
 
 class ChatController {

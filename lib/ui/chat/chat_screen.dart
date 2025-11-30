@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:gap/gap.dart';
-import 'package:noise_chat/config/chat/providers/chat_provider.dart';
-import 'package:noise_chat/config/chat/chat_controller.dart';
+import 'package:noise_chat/config/providers/chat_provider.dart';
+import 'package:noise_chat/config/controllers/chat_controller.dart';
 import 'package:noise_chat/ui/chat/widgets/message_bubble.dart';
 
 class ChatScreen extends ConsumerStatefulWidget {

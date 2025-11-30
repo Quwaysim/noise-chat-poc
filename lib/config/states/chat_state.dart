@@ -1,5 +1,5 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import '../../../domain/models/message.dart';
+import 'package:noise_chat/domain/models/message.dart';
 
 class ChatState {
   final AsyncValue<List<Message>> messages;
